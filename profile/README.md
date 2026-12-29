@@ -6,7 +6,7 @@ Small Rust projects you can run and explore: terminal games, practical tools, ge
 
 | Project | What to try |
 | --- | --- |
-| [Contour Steps](https://github.com/LoIV44/contour-steps) | **Latest · Dec 28:** Generate an SVG postcard of fictional terrain. |
+| [Tile Drift](https://github.com/LoIV44/tile-drift) | **Latest · Dec 29:** Solve a reproducible 15-tile sliding puzzle. |
 | [Rust Lab](https://github.com/LoIV44/rust-lab) | Browse the daily project archive. Each entry has its own quick start and tests. |
 | [Signal Garden](https://github.com/LoIV44/signal-garden) | Rotate tiles to guide light to a flower. A new puzzle is generated locally each day. |
 | [Seed Loom](https://github.com/LoIV44/seed-loom) | Give it a seed and get a repeatable SVG textile. Start with the Ember or Tide example. |
